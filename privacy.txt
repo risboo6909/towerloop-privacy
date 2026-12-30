@@ -1,0 +1,15 @@
+TowerLoop Privacy Policy
+Effective December 30, 2026
+
+TowerLoop is a game by No Solution Games. For privacy questions or requests, email nosolutiongames@proton.me.
+
+On your device
+TowerLoop stores your current run (level, difficulty, score and lives), best scores, tutorial status, volume and graphics preferences in its private app storage. This lets you resume play and keeps your settings between sessions. A recovery copy protects against interrupted saves. Options > Reset Progress removes your run, scores and tutorial status. Clearing the app's storage removes local settings too.
+
+Offline play
+TowerLoop does not require an account or transmit gameplay data to the developer. It has no cloud saves, ads, in-app purchases or analytics SDKs. Your progress is local to this installation. Uninstalling or clearing app storage can permanently remove it. TowerLoop cannot recover or transfer it to another phone.
+
+Google Play handles app distribution under Google's privacy policy at https://policies.google.com/privacy. Depending on your device settings, Google may collect diagnostics and make aggregated reports available to developers.
+
+Support
+If you email us, we use your address and message to handle your request and retain them only as long as needed for that purpose or as required by law. Contact us at the address above to request access, correction or deletion of information we hold.
